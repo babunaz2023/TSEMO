@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsemo"
+version = "0.1.0"
+description = "Thompson Sampling Efficient Multi-objective Optimization (TSEMO) for expensive black-box functions"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["bayesian optimization", "multi-objective optimization", "gaussian process",
+            "thompson sampling", "pareto front", "nsga-ii", "hypervolume"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.21", "scipy>=1.7", "scikit-learn>=1.0"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.4"]
+dev = ["pytest>=7", "matplotlib>=3.4"]
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/tsemo-python"
+
+[tool.setuptools]
+packages = ["tsemo"]
